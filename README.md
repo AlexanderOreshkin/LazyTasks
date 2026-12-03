@@ -19,7 +19,7 @@
 
 ## Доступ к приложению
 
-Веб-версия развёрнута на Vercel: **[https://lazy-tasks.vercel.app/]**
+Веб-версия развёрнута на Vercel: **https://lazy-tasks.vercel.app/**
 
 ## Установка на Android (APK)
 
