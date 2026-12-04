@@ -108,7 +108,7 @@ onUnmounted(() => {
             @click="chooseMood('light')"
           >
             <Doodles name="feather" :size="54" />
-            <span class="mood-card__title">Полениться правильно</span>
+            <span class="mood-card__title">Изи-мод</span>
             <span class="mood-card__sub">
               Лёгкое дело · {{ counts.light ? `в мешке: ${counts.light}` : 'пусто' }}
             </span>
@@ -120,7 +120,7 @@ onUnmounted(() => {
             @click="chooseMood('heavy')"
           >
             <Doodles name="mountain" :size="54" />
-            <span class="mood-card__title">Рвануть серьёзное</span>
+            <span class="mood-card__title">Покоряем горы!</span>
             <span class="mood-card__sub">
               Среднее или сложное · {{ counts.heavy ? `в мешке: ${counts.heavy}` : 'пусто' }}
             </span>
