@@ -134,10 +134,10 @@ function cancelDelete() {
 
         <p class="profile__title">{{ title }}</p>
         <p class="profile__caption">
-          {{ avatarMeta.name }}: «{{ avatarMeta.caption }}»
+          «{{ avatarMeta.caption }}»
         </p>
         <p class="profile__baglevel">
-          Мешок: <strong>{{ bagLevel.name }}</strong> — {{ bagLevel.note }}
+          <strong>{{ bagLevel.name }}</strong> — {{ bagLevel.note }}
         </p>
 
         <div v-if="avatarPickerOpen" class="avatar-grid profile__picker">
@@ -156,7 +156,7 @@ function cancelDelete() {
       </section>
 
       <section class="profile__card sticker sticker--tilt-r" aria-label="Статистика">
-        <h3 class="profile__card-title">Статистика лентяя</h3>
+        <h3 class="profile__card-title">Статистика вполненных дел</h3>
         <dl class="profile__stats">
           <div v-for="s in stats" :key="s.label" class="profile__stat">
             <dt>{{ s.label }}</dt>

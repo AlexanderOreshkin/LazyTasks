@@ -14,14 +14,14 @@ export const DIFFICULTY = {
   medium: {
     key: 'medium',
     label: 'Среднее',
-    hint: 'до пары часов. Можно перенести с комментарием.',
+    hint: 'До пары часов. Можно перенести с комментарием.',
     postpone: true,
     weight: 2,
   },
   hard: {
     key: 'hard',
     label: 'Сложное',
-    hint: 'большое дело. Можно перенести с комментарием.',
+    hint: 'Большое дело. Можно перенести с комментарием.',
     postpone: true,
     weight: 3,
   },
@@ -30,14 +30,14 @@ export const DIFFICULTY = {
 export const MAX_ACTIVE = 2
 
 export const AVATARS = [
-  { key: 'sloth', name: 'Ленивец', caption: 'мешок — мой лучший друг' },
-  { key: 'snail', name: 'Улитка', caption: 'зато со своим домом' },
-  { key: 'koala', name: 'Коала', caption: 'сплю 20 часов и горжусь' },
-  { key: 'capybara', name: 'Капибара', caption: 'всё равно всем доволен' },
-  { key: 'panda', name: 'Панда', caption: 'работаю в бамбуковом стиле' },
-  { key: 'owl', name: 'Сова', caption: 'делаю дела ночью' },
-  { key: 'giraffe', name: 'Жираф', caption: 'вижу дела издалека' },
-  { key: 'cheetah', name: 'Гепард', caption: 'самое быстрое дело на районе' },
+  { key: 'sloth', name: 'Ленивец', caption: 'Мешок — мой лучший друг' },
+  { key: 'snail', name: 'Улитка', caption: 'Зато со своим домом' },
+  { key: 'koala', name: 'Коала', caption: 'Сплю 20 часов и горжусь' },
+  { key: 'capybara', name: 'Капибара', caption: 'Всё равно всем доволен' },
+  { key: 'panda', name: 'Панда', caption: 'Работаю в бамбуковом стиле' },
+  { key: 'owl', name: 'Сова', caption: 'Делаю дела ночью' },
+  { key: 'giraffe', name: 'Жираф', caption: 'Вижу дела издалека' },
+  { key: 'cheetah', name: 'Гепард', caption: 'Самое быстрое дело на районе' },
 ]
 
 function load() {
